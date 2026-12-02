@@ -85,7 +85,7 @@ export const Navigation = () => {
     >
       <Container maxWidth={false} sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', maxWidth: '1500px', py: { xs: 1.5, md: 1.75 }, px: { xs: 2, sm: 3, md: 5 } }}>
         <Link href='#home' aria-label={t('nav.home')} underline='none' sx={{ display: 'inline-flex', color: 'primary.main', p: '4px 8px', borderRadius: 2, fontSize: { xs: '1.1rem', sm: '1.3rem' }, fontWeight: 800, letterSpacing: '-0.08em', '&:hover': { backgroundColor: 'rgba(168, 85, 247, 0.1)' } }}>
-          GC
+          JJ
         </Link>
 
         {!isMobile && (
@@ -118,7 +118,7 @@ export const Navigation = () => {
               <IconButton aria-label='Open navigation menu' onClick={() => setIsDrawerOpen(true)}><MenuIcon /></IconButton>
               <Drawer anchor='right' open={isDrawerOpen} onClose={closeDrawer}>
                 <Box sx={{ width: 290, p: 2.5 }} role='presentation'>
-                  <Typography sx={{ fontWeight: 800, mb: 1 }}>GC</Typography>
+                  <Typography sx={{ fontWeight: 800, mb: 1 }}>JJ</Typography>
                   <Divider sx={{ mb: 1 }} />
                   <List>
                     {navItems.map((item) => (

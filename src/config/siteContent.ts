@@ -3,6 +3,7 @@ import habitFlowLandingImage from '../assets/habitflowlanding.png'
 import pagpayImage from '../assets/pagpay.png'
 import curriculumPdf from '../assets/currículo.pdf'
 import miniTwitter from '../assets/mini-twitter.png'
+import gliomaImage from '../assets/glioma.png'
 import resumeEnglishPdf from '../assets/Resume - English.pdf'
 import cozinhaLoboImage from '../assets/cozinhalobo.png'
 
@@ -49,6 +50,7 @@ export type ProjectCard = {
   highlights: LocalizedList
   figmaUrl?: string
   githubUrl?: string
+  githubUrl2?: string
   liveUrl?: string
   color: string
   img: string
@@ -106,6 +108,54 @@ export const PROJECT_CARDS: ProjectCard[] = [
 
   color: '#1e1e2e',
 },
+  {
+    title: {
+      pt: 'Análise de Dados de Low-Grade Glioma',
+      en: 'Low-Grade Glioma Data Analysis',
+    },
+
+    description: {
+      pt: 'Análise exploratória e agrupamento de perfis clínicos de pacientes com Low-Grade Glioma utilizando dados do TCGA-LGG.',
+      en: 'Exploratory analysis and clustering of clinical profiles of patients with Low-Grade Glioma using TCGA-LGG data.',
+    },
+
+    kind: {
+      pt: 'Ciência de Dados e Bioinformática',
+      en: 'Data Science and Bioinformatics',
+    },
+
+    img: gliomaImage,
+
+    technologies: {
+      pt: 'R, Análise de Dados, Bioinformática',
+      en: 'R, Data Analysis, Bioinformatics',
+    },
+
+    fileName: 'low-grade-glioma-analysis.R',
+
+    role: {
+      pt: 'Análise Exploratória de Dados',
+      en: 'Exploratory Data Analysis',
+    },
+
+    highlights: {
+      pt: [
+        'Análise exploratória de dados clínicos do TCGA-LGG.',
+        'Agrupamento de perfis clínicos de pacientes.',
+        'Investigação de possíveis relações entre os grupos identificados e a sobrevivência dos pacientes.',
+        'Aplicação de técnicas de análise de dados em um contexto de bioinformática.',
+      ],
+      en: [
+        'Exploratory analysis of TCGA-LGG clinical data.',
+        'Clustering of patient clinical profiles.',
+        'Investigation of possible relationships between identified groups and patient survival.',
+        'Application of data analysis techniques in a bioinformatics context.',
+      ],
+    },
+    githubUrl: 'https://github.com/Judysonandrade/AN-LISE-EXPLORAT-RIA-DE-DADOS-DE-LOW-GRADE-GLIOMA.git',
+    githubUrl2: 'https://github.com/Judysonandrade/Agrupamento---ANALISE-EXPLORATORIA-DE-DADOS-DE-LOW-GRADE-GLIOMA.git',
+    color: '#111827',
+  },
   {
     title: {
       pt: 'HabitFlow Landing Page',

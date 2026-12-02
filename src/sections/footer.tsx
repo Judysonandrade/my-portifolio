@@ -40,7 +40,7 @@ const Footer = () => {
             </Link>{' · '}{t('footer.rightsReserved', { year: currentYear })}
           </Typography>
           <Box sx={{ mt: 2 }}>
-            <CodeLabel compact>{'export default GeorgiaCarin'}</CodeLabel>
+            <CodeLabel compact>{'export default JudysonJustino'}</CodeLabel>
           </Box>
         </Box>
       </Container>
